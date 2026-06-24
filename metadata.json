@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Registration & Confirmation System",
+  "description": "A complete system for registering to workshops with duplicate prevention, real-time seat tracking, confirmation codes, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
